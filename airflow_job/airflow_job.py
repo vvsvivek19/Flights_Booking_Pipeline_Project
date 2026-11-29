@@ -46,7 +46,7 @@ def flights_booking():
     file_sensor = GCSObjectExistenceSensor(
         task_id = "check_for_new_csv_file",
         bucket=gcs_bucket,
-        object=f"project-1-flight-booking-analysis/source-{env}/flight_booking.csv",
+        object=f"source-{env}/flight_booking.csv",
         google_cloud_conn_id="google_cloud_default",
         timeout = 300,
         poke_interval = 30,
