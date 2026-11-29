@@ -2,7 +2,7 @@
     "env":"dev",
     "gcs_bucket":"project-1-flight-booking-analysis",
     "bq_project":"project-86f9f620-7340-4e1c-921",
-    "bq_dataset":"fight_data_dev",
+    "bq_dataset":"flight_data_dev",
     "tables": {
       "transformed_table": "transformed_flight_data_dev",
       "route_insights_table": "route_insights_dev",
