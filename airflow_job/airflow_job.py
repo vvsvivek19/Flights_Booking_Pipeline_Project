@@ -90,7 +90,6 @@ def flights_booking():
     )
     
     file_sensor >> pyspark_task
-    
 
 # Instantiating the Dag
 flights_booking()
