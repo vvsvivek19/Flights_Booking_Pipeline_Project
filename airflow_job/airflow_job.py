@@ -1,7 +1,7 @@
 from datetime import timedelta
 from pendulum import datetime
 import uuid
-from airflow.sdk import dag
+from airflow.decorators import dag
 from airflow.providers.google.cloud.operators.dataproc import DataprocCreateBatchOperator
 from airflow.providers.google.cloud.sensors.gcs import GCSObjectExistenceSensor
 from airflow.models import Variable
